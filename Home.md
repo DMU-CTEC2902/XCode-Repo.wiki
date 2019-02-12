@@ -22,7 +22,7 @@ Film review website
 
 * Users ability to reply to comments
 
-* Testing
+* News stories
 
 * Adding, Updating, Deleting films
 
@@ -30,9 +30,9 @@ Film review website
 
 * Tables for most/least popular movies (based on rating)
 
-* News stories
-
 * Proper documentation i.e ERDs, Class diagrams and Use case diagrams, sketches.
+
+* Testing
 
 ## Pages
 ### Home
