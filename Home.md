@@ -1,16 +1,15 @@
-Welcome to the XCode-Repo wiki!
+# Welcome to the XCode-Repo wiki!
 
-This should include requirements for the project, issues we need to tackle etc.
+## Project
+Film review website
 
-Project: Film review website
-
-Plan:
+## Plan:
 1. Analyse possible requirements from the brief
 2. Gather initial documentation needed for the developers
 3. Develop a system followed by appropriate testing
-4. Present the work 
+4. Present the work detailing our process and work itself
 
-Functions of System:
+## Functions of System
 * Connection to the database
 
 * Individual account registering
