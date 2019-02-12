@@ -45,6 +45,7 @@ Film review website
 2. Associated movies.
 ### Ratings
 1. Multiple league tables of films
+2. tables for different categories i.e "newest releases" or "Highest rating"
 
 ## Potential Issues
 1. Managing conflicts on GitHub.
