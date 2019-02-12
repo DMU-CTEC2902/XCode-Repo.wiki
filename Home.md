@@ -27,7 +27,7 @@ Functions of System:
 
 * Page for most/least popular movies (based on rating)
 
-* News stories (main page)
+* News stories
 
 ## Pages
 ### Home
