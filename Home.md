@@ -20,7 +20,7 @@ Film review website
 
 * Users ability to add comments for a actors/directors
 
-* Ability to reply to comments
+* Users ability to reply to comments
 
 * Testing
 
@@ -28,7 +28,7 @@ Film review website
 
 * Adding a movie general information, description, tags, actors, directors
 
-* Page for most/least popular movies (based on rating)
+* Tables for most/least popular movies (based on rating)
 
 * News stories
 
