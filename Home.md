@@ -32,11 +32,20 @@ Functions of System:
 ## Pages
 ### Home
 1. News stories
+2. league table of films.
 ### Films Page
 1. General information about the movie
 2. Movie description
 3. Reviews with possible replies from other users
+### Actors page
+1. Actor description.
+2. Associated movies.
 
-
+## Potential Issues
+1. Managing conflicts on GitHub.
+2. Ensuring that we're working on the correct branch i.e not the master.
+3. Planning must be rigorous.
+4. Team members must understand their roles.
+5. Attending regular group meetings or contacting group members.
 
 
