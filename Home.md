@@ -32,6 +32,8 @@ Film review website
 
 * News stories
 
+* Proper documentation i.e ERDs, Class diagrams and Use case diagrams, sketches.
+
 ## Pages
 ### Home
 1. News stories
