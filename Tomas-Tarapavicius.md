@@ -1,7 +1,5 @@
-# Something
+# Role
+## Developer
 
-## Role
-### Developer
-
-## Responsibilities
-### 
+# Responsibilities
+## 
