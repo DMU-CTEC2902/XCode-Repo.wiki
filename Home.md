@@ -9,7 +9,7 @@ Film review website
 3. Develop a system followed by appropriate testing
 4. Present the work detailing our process and work itself
 
-## Functions of System
+## System Will Include
 * Connection to the database
 
 * Individual account registering
@@ -36,13 +36,15 @@ Film review website
 ### Home
 1. News stories
 2. league table of films.
-### Films Page
+### Films
 1. General information about the movie
 2. Movie description
 3. Reviews with possible replies from other users
-### Actors page
+### Actors
 1. Actor description.
 2. Associated movies.
+### Ratings
+1. Multiple league tables of films
 
 ## Potential Issues
 1. Managing conflicts on GitHub.
