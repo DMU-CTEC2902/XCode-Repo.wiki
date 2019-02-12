@@ -5,6 +5,10 @@ This should include requirements for the project, issues we need to tackle etc.
 Project: Film review website
 
 Plan:
+1. Analyse possible requirements from the brief
+2. Gather initial documentation needed for the developers
+3. Develop a system followed by appropriate testing
+4. Present the work 
 
 Functions of System:
 * Connection to the database
