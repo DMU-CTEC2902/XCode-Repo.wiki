@@ -35,7 +35,7 @@ Film review website
 ## Pages
 ### Home
 1. News stories
-2. league table of films.
+2. League table of films.
 ### Films
 1. General information about the movie
 2. Movie description
