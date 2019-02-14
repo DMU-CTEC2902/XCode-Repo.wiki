@@ -1,1 +1,3 @@
 # Role: Analyst
+
+## Responsibilities
