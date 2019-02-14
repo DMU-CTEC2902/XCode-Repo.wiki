@@ -7,3 +7,5 @@ As an analyst, the main responsibilities for myself will be: creating diagrams f
 Some of the diagrams that I will be completing as a Analyst will be:
 * Class Diagrams
 * ERDs
+* Use Case Diagrams
+* Sketches
