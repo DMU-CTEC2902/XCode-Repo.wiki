@@ -10,8 +10,9 @@ Aspects of the project I intend to work on will be:
 * Helping system analysts should help be required
 * Testing
 * working on Admin rights
-* Adding reviews, comments and replys to films
+* Adding reviews, comments and reply's to films
 * Database connectivity
+* Adding a movie general information, description, tags, actors, directors
 
 
 
