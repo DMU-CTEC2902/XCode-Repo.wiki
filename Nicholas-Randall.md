@@ -8,6 +8,8 @@ I will be ensuring that the work I do for this assignment adheres to the given a
 Aspects of the project I intend to work on will be:
 * The league table to display films based on rating/ other requirements
 * Helping system analysts should help be required
+* Testing
+* working on Admin rights
 
 
 
